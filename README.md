@@ -1,5 +1,9 @@
 # CareerLens AI
 
+## Project contribution
+
+Bridges student opportunity discovery and recruiter talent screening with AI-assisted matching, feedback, and recommendation workflows.
+
 ## Architecture
 
 ```mermaid
@@ -15,6 +19,8 @@ flowchart LR
 ### AI Opportunity Recommendation & Talent Matchmaking Platform
 
 CareerLens AI helps students discover better career opportunities while enabling recruiters to screen and match talent faster using AI.
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://careerlens-ai-mvp.streamlit.app/)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-red)
