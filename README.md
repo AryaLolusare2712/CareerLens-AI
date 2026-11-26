@@ -1,5 +1,17 @@
 # CareerLens AI
 
+## Architecture
+
+```mermaid
+flowchart LR
+  S[Students] --> P[CareerLens platform]
+  R[Recruiters] --> P
+  P --> M[Matching and recommendation engine]
+  M --> L[AI analysis]
+  M --> D[Opportunity and candidate data]
+  M --> O[Ranked matches and feedback]
+```
+
 ### AI Opportunity Recommendation & Talent Matchmaking Platform
 
 CareerLens AI helps students discover better career opportunities while enabling recruiters to screen and match talent faster using AI.
